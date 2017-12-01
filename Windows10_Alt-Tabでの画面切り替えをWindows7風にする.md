@@ -1,4 +1,4 @@
-1.レジストリエディタを起動し、以下のPaghへ移動<br>
+1.レジストリエディタを起動<br>
 
 2.以下のPathへ移動<br>
 `HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer`
