@@ -1,4 +1,4 @@
-1.レジストリエディタを起動<br>
+1.ファイル名を指定して実行にて「regedit」を入力、レジストリエディタを起動<br>
 
 2.以下のPathへ移動<br>
 `HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer`
