@@ -1,4 +1,4 @@
-* 以下のファイルをインポート
+* ツール > オプション > 色とフォント > スキン > インポート
     * Visual Studio Code - Dark.ps1xml 
 	```
 	<?xml version="1.0" encoding="utf-16"?>
